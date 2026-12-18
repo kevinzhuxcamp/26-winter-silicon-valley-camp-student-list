@@ -420,7 +420,7 @@ function drawTabs(){
   $("#day").innerHTML = `<ul>${items.map(([, t, en, zh, note, k]) =>
     `<li class="${k || ""}"><time>${esc(t)}</time><div><b>${esc(en)}</b><span class="zh">${esc(zh)}</span>${note ? `<span class="note">${esc(note)}</span>` : ""}</div></li>`).join("")}</ul>`;
   $("#tabs").querySelectorAll("button").forEach((b, i) => b.onclick = () => { sel = i; drawTabs(); $("#t" + i).focus(); });
-  $("#t" + sel).scrollIntoView({block:"nearest", inline:"nearest"});
+  { const tb = $("#tabs"), bt = $("#t" + sel); tb.scrollLeft = bt.offsetLeft - tb.offsetLeft - 8; }
 }
 $("#tabs").addEventListener("keydown", e => {
   if(e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
