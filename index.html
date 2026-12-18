@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camp at a Glance</title>
+<meta name="claude:search" content="A one-page parent guide for a coding winter camp. Parents enter a student's name or ID to see the child's class in large type, then follow numbered arrival steps, a campus route map, a two-row classroom layout that highlights the child's room, and a daily schedule with a tab for each camp day that opens on today. Navy and yellow branding, English first with Chinese second.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8e8,#0d0b29);--ink:light-dark(#15122f,#f4f1ff);--mut:light-dark(#5d5a7a,#b9b5d9);--navy:#16135e;--yel:#ffc20e;--org:#f7941d;--card:light-dark(#fff,#1a1747);--line:light-dark(#efe4c8,#2f2b66);--soft:light-dark(#fff1c7,#2a2560);--logo:light-dark(#16135e,#ffffff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.zh{display:block;color:var(--mut);font-weight:600;font-size:.86em;line-height:1.35}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{background:var(--card);border-bottom:4px solid var(--yel)}
+.bar .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-block:10px}
+.bar svg{height:32px;width:auto;flex:none}
+.bar p{margin:0;font-weight:800;font-size:15px;line-height:1.3}
+.bar p span{display:block;font-weight:600;color:var(--mut);font-size:13px}
+.hero{background:var(--navy);color:#fff;padding:20px 0 66px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .ev{display:inline-block;background:var(--yel);color:var(--navy);font-weight:900;font-size:14px;padding:4px 12px;border-radius:999px}
+.hero h1{font-size:clamp(30px,7.5vw,42px);font-weight:900;margin:10px 0 2px}
+.hero .h2{font-size:clamp(20px,5vw,26px);font-weight:800;color:var(--yel);margin:0}
+.hero .sub{margin:8px 0 0;max-width:34em;font-weight:600;color:#d9d6ff;font-size:15px}
+.hero .x{position:absolute;right:-40px;top:-30px;width:260px;opacity:.18}
+</style>
+<div class="bar"><div class="wrap">
+  <svg viewBox="0 0 250 64" role="img" aria-label="X-Camp">
+    <polygon points="4,6 26,6 62,58 40,58" fill="#ffc20e"/>
+    <polygon points="40,6 62,6 26,58 4,58" fill="#f7a823"/>
+    <polygon points="33,32 40,22 47,32 40,42" fill="#f59a1b"/>
+    <rect x="70" y="30" width="12" height="4" rx="2" fill="#f7941d"/>
+    <text x="90" y="48" font-family="Comfortaa,Nunito,sans-serif" font-weight="700" font-size="44" fill="var(--logo)">Camp</text>
+  </svg>
+  <p>X-Camp 2026 Silicon Valley Winter Camp<span>Dec 19 – 23, 2026 · Queen of Apostles School</span></p>
+</div></div>
+
+<header class="hero">
+  <svg class="x" viewBox="0 0 66 64" aria-hidden="true"><polygon points="4,6 26,6 62,58 40,58" fill="#ffc20e"/><polygon points="40,6 62,6 26,58 4,58" fill="#f7a823"/></svg>
+  <div class="wrap">
+    <span class="ev">2026 Silicon Valley Winter Camp</span>
+    <h1>Camp at a Glance</h1>
+    <p class="h2">营期一图流</p>
+    <p class="sub">Look up your child's class, then follow the arrival steps, map and daily schedule.<br>查询孩子班级，按入场步骤、地图和每日日程参加营期。</p>
+  </div>
+</header>
+
+<style>
+main{margin-top:-48px;position:relative}
+.box{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 12px 32px rgba(22,19,94,.16);border:1px solid var(--line)}
+form{display:flex;gap:10px;flex-wrap:wrap}
+label.l{width:100%;font-weight:900;font-size:16px}
+label.l small{font-weight:700;color:var(--mut)}
+#q{flex:1 1 200px;font-size:17px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+#q:focus{border-color:var(--org);outline:none}
+.go{flex:0 0 auto;background:var(--yel);color:var(--navy);border:0;border-radius:14px;padding:0 20px;min-height:48px;font-weight:900;font-size:17px;cursor:pointer}
+.hint{font-size:13px;color:var(--mut);margin:8px 0 0;line-height:1.45}
+#out{margin-top:12px}
+.res{background:var(--card);border-radius:18px;border:1px solid var(--line);overflow:hidden;box-shadow:0 12px 32px rgba(22,19,94,.12)}
+.who{padding:12px 16px 10px}
+.who b{font-size:21px;font-weight:900;display:block;line-height:1.2}
+.who span{font-size:14px;color:var(--mut);font-weight:700}
+.cls{background:var(--yel);color:var(--navy);padding:12px 16px 14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:flex-end}
+.cls small{font-weight:900;font-size:14px;width:100%}
+.cls strong{white-space:nowrap;font-size:clamp(36px,10vw,50px);font-weight:900;line-height:1}
+.cls em{font-style:normal;font-weight:900;font-size:16px;background:var(--navy);color:#fff;border-radius:12px;padding:6px 12px;white-space:nowrap;line-height:1.2;text-align:center}
+.cls em span{display:block;font-size:12px;font-weight:700;color:var(--yel)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;padding:16px 20px}
+.facts div{flex:1 1 160px;background:var(--soft);border-radius:14px;padding:10px 14px}
+.facts span{display:block;font-size:13px;font-weight:800;color:var(--mut)}
+.facts b{font-size:22px;font-weight:900}
+.see{display:block;margin:12px 16px 14px;width:calc(100% - 32px);min-height:44px;border-radius:14px;border:2px solid var(--navy);background:transparent;color:var(--ink);font-weight:900;cursor:pointer}
+:root[data-theme=dark] .see,.see{border-color:var(--org)}
+.pick,.none{background:var(--card);border-radius:22px;border:1px solid var(--line);padding:18px}
+.none{border:2px dashed var(--org)}
+.pick h3,.none h3{font-size:20px;font-weight:900;margin-bottom:8px}
+.none p{margin:0}
+.pick button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;min-height:56px;padding:10px 14px;margin-top:8px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.pick button:hover{border-color:var(--org)}
+.pick small{color:var(--mut);font-weight:800;white-space:nowrap}
+.cf{background:var(--soft);border-radius:12px;padding:10px 14px}
+.cf b{display:block;font-size:22px;font-weight:900}
+.cf span{font-size:14px;color:var(--mut);font-weight:700}
+.yn{display:grid;gap:8px;margin-top:10px}
+.pick .yn button{margin:0;justify-content:center;font-weight:900;min-height:48px}
+.pick .yn button.y{background:var(--yel);border-color:var(--yel);color:var(--navy)}
+</style>
+<main class="wrap">
+  <div class="box">
+    <form id="f" autocomplete="off">
+      <label class="l" for="q">Student name or X-Camp ID <small>· 学生英文名或 X-Camp ID</small></label>
+      <input id="q" name="q" type="text" placeholder="e.g. First Last / XC123456" enterkeyhint="search" autocapitalize="off" spellcheck="false">
+      <button class="go" type="submit">Search 查询</button>
+    </form>
+  </div>
+  <section id="out" aria-live="polite"></section>
+
+<style>
+.sec{margin-top:24px}
+.sec>h2{font-size:clamp(22px,5vw,26px);font-weight:900}
+.sec>h2 .zh{font-size:15px;margin-top:2px}
+.sec>.lead{color:var(--mut);margin:4px 0 10px;font-size:14px}
+ol.steps{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+ol.steps li::before{content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--yel);font-weight:900;display:grid;place-items:center;font-size:17px}
+:root[data-theme=dark] ol.steps li::before{background:var(--yel);color:var(--navy)}
+ol.steps b{font-weight:900;display:block;line-height:1.3}
+ol.steps li.last{border:2px solid var(--yel);background:var(--soft)}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.split div{background:var(--card);border-radius:10px;padding:7px 10px;font-size:14px;line-height:1.35}
+.split div b{font-size:14px;display:inline}
+</style>
+  <section class="sec" id="arrive">
+    <h2>Arrival steps<span class="zh">入场步骤</span></h2>
+    <ol class="steps" id="steps"></ol>
+  </section>
+
+<style>
+.map{margin:10px 0 0;background:var(--card);border-radius:18px;border:1px solid var(--line);padding:8px}
+.map img{width:100%;display:block;border-radius:12px;cursor:zoom-in}
+.map figcaption{font-size:13px;color:var(--mut);text-align:center;margin-top:6px}
+</style>
+  <section class="sec">
+    <h2>Campus route map<span class="zh">营地路线图</span></h2>
+    <figure class="map"><img id="mapimg" src="map.jpg" alt="Route: Moorpark Ave gate, inner parking lot, Check-In point (报到点), teaching area"><figcaption>Tap to enlarge · 点图放大</figcaption></figure>
+  </section>
+
+<style>
+.plan{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.fl{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:stretch}
+.fl+.fl{margin-top:10px;padding-top:10px;border-top:2px dashed var(--line)}
+.fl>h3{font-size:17px;font-weight:900;align-self:center;line-height:1.1}
+.fl>h3 span{display:block;font-size:13px;color:var(--mut);font-weight:800}
+.rooms{display:grid;gap:6px}
+.rooms div{border:2px solid var(--line);border-radius:10px;min-height:58px;padding:5px 4px;display:grid;place-content:center;text-align:center;font-weight:900;font-size:15px;line-height:1.15;background:var(--bg)}
+@media(max-width:520px){.fl{grid-template-columns:minmax(0,1fr)}.fl>h3{display:flex;gap:8px;align-items:baseline}.split{grid-template-columns:minmax(0,1fr)}.rooms div{font-size:14px}}
+.rooms div.cl{border-color:var(--navy);color:var(--ink)}
+:root[data-theme=dark] .rooms div.cl{border-color:#8f8ae6}
+.rooms div.gr{color:var(--mut);font-weight:700;border-style:dashed}
+.rooms div.of{border-color:var(--org);background:light-dark(#fff3e4,#3a2a1a)}
+.rooms div.me{background:var(--yel);border-color:var(--yel);color:var(--navy);box-shadow:0 0 0 4px rgba(255,194,14,.35)}
+.rooms small{display:block;font-size:11px;font-weight:800;margin-top:3px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--mut);font-weight:700;margin-top:10px}
+.key i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+</style>
+  <section class="sec" id="layout">
+    <h2>Classroom layout<span class="zh">教室分布</span></h2>
+    <p class="lead">Rough layout, not to scale. 示意图，非按比例。</p>
+    <div class="plan" id="plan"></div>
+  </section>
+
+<style>
+.tabs{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 6px;margin-top:4px}
+.tabs button{flex:none;scroll-snap-align:start;min-width:84px;min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:900;line-height:1.15;cursor:pointer;padding:6px 12px;position:relative}
+.tabs button small{display:block;font-weight:700;font-size:12px;color:var(--mut)}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tabs button[aria-selected=true] small{color:var(--yel)}
+:root[data-theme=dark] .tabs button[aria-selected=true]{background:var(--yel);border-color:var(--yel);color:var(--navy)}
+:root[data-theme=dark] .tabs button[aria-selected=true] small{color:var(--navy)}
+.tabs b.t{position:absolute;top:-8px;right:-4px;background:var(--org);color:#fff;font-size:11px;border-radius:999px;padding:1px 7px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 14px;margin-top:4px}
+.day li{display:grid;grid-template-columns:minmax(0,9.6em) minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.day li:first-child{border-top:0}
+.day ul{list-style:none;margin:0;padding:0}
+.day time{font-weight:800;color:var(--mut);font-size:14px}
+.day b{font-weight:900;display:block;line-height:1.3}
+.day li.k b{color:light-dark(#16135e,#ffd65a)}
+.day li.sp{background:var(--soft);margin:0 -14px;padding-inline:14px;border-top-color:transparent}
+.day li.sp b{color:light-dark(#b85f00,#ffb860)}
+.day .note{font-size:13px;color:var(--mut);display:block}
+.sched-note{font-size:13px;color:var(--mut);margin:10px 0 0}
+</style>
+  <section class="sec" id="sched">
+    <h2>Daily schedule (PT)<span class="zh">每日日程（太平洋时间）</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="day" id="day" role="tabpanel"></div>
+    <p class="sched-note">Class times may vary slightly based on each teacher's arrangement.<br>各班上课时间可能根据老师安排略有调整。</p>
+  </section>
+
+<style>
+footer{text-align:center;font-size:13px;color:var(--mut);margin:24px 0 30px}
+#zoom{position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.9);overflow:auto}
+#zoom[hidden]{display:none}
+#zoom img{width:1600px;max-width:none;display:block}
+#zoom button{position:fixed;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#15122f;font-weight:900;font-size:22px}
+</style>
+  <footer id="help"></footer>
+</main>
+<div id="zoom" hidden><img src="map.jpg" alt="Campus route map, large"><button type="button" aria-label="Close 关闭">×</button></div>
+
+<script>
+{
+/* ================== Roster 名单（替换成真实名单） ==================
+   id X-Camp ID · en 英文名 · aka 其他叫法(可选) · cls 班级（要和下面 LAYOUT 里的名字一致） */
+const DATA = [
+  {"id": "XC276268", "en": "Boen Na", "cls": "101"},
+  {"id": "XC265288", "en": "Haoxuan Qin", "cls": "101"},
+  {"id": "XC265612", "en": "Kelly Zhang", "cls": "101"},
+  {"id": "XC265826", "en": "Maxwell Huang", "cls": "101"},
+  {"id": "XC273066", "en": "Jayden Mao", "cls": "101"},
+  {"id": "XC265766", "en": "Evelyn Xiang", "cls": "102"},
+  {"id": "XC265063", "en": "Alexander Feng", "cls": "102"},
+  {"id": "XC260086", "en": "Chloe Zou", "cls": "102"},
+  {"id": "XC263233", "en": "Nicholas Xiang", "cls": "102"},
+  {"id": "XC260903", "en": "Zhijia Guo", "cls": "102"},
+  {"id": "XC265600", "en": "William Huang", "cls": "102"},
+  {"id": "XC265615", "en": "Yumo Liu", "cls": "102"},
+  {"id": "XC265688", "en": "Winston Wang", "cls": "102"},
+  {"id": "XC253984", "en": "Jason Wang", "cls": "102"},
+  {"id": "XC265797", "en": "Ethan Zhang", "cls": "102"},
+  {"id": "XC253658", "en": "Vanessa", "cls": "102"},
+  {"id": "XC263918", "en": "Lawrence Shi", "cls": "102"},
+  {"id": "XC265656", "en": "Dylan Shen", "cls": "102"},
+  {"id": "XC260187", "en": "Jake Yao", "cls": "102"},
+  {"id": "XC265471", "en": "Joc Ying", "cls": "102"},
+  {"id": "XC276229", "en": "Kaylin Chen", "cls": "102"},
+  {"id": "XC276364", "en": "Daron Dosch", "cls": "200"},
+  {"id": "XC263469", "en": "Ryan Zhang", "cls": "200"},
+  {"id": "XC260085", "en": "Masami Fuse", "cls": "200"},
+  {"id": "XC264373", "en": "Steven Liu", "cls": "200"},
+  {"id": "XC260127", "en": "Tim Rey Zhang", "cls": "200"},
+  {"id": "XC255029", "en": "Felix Xu", "cls": "200"},
+  {"id": "XC260128", "en": "Tom Zhang", "cls": "200"},
+  {"id": "XC265253", "en": "Karina Zhao", "cls": "200"},
+  {"id": "XC265778", "en": "Andy Liu", "cls": "200"},
+  {"id": "XC264766", "en": "Ethan Qu", "cls": "200"},
+  {"id": "XC265448", "en": "Jeffrey Fan", "cls": "200"},
+  {"id": "XC260597", "en": "Zoey Hu", "cls": "200"},
+  {"id": "XC265558", "en": "Wenxi Qin", "cls": "200"},
+  {"id": "XC263764", "en": "Felix H", "cls": "200"},
+  {"id": "XC263409", "en": "Kari Wang", "cls": "200"},
+  {"id": "XC264330", "en": "Emma Yang", "cls": "200"},
+  {"id": "XC273103", "en": "", "cls": "Pre-Bronze"},
+  {"id": "XC260606", "en": "Alex Wang", "cls": "Pre-Bronze"},
+  {"id": "XC255026", "en": "Maddox Zhang", "cls": "Pre-Bronze"},
+  {"id": "XC230687", "en": "Christine Wang", "cls": "Pre-Bronze"},
+  {"id": "XC264625", "en": "Advit Sharma", "cls": "Pre-Bronze"},
+  {"id": "XC264054", "en": "Aiden Liu", "cls": "Pre-Bronze"},
+  {"id": "XC273082", "en": "Enle Yao", "cls": "Pre-Bronze"},
+  {"id": "XC250134", "en": "Dylan Xi", "cls": "Pre-Bronze"},
+  {"id": "XC250101", "en": "Audrey Wang", "cls": "Pre-Bronze"},
+  {"id": "XC262379", "en": "Jason Feng", "cls": "Pre-Bronze"},
+  {"id": "XC241248", "en": "Timothy Su", "cls": "Pre-Bronze"},
+  {"id": "XC242256", "en": "Maisey Xie", "cls": "Pre-Bronze"},
+  {"id": "XC260994", "en": "Ryan Shen", "cls": "Pre-Bronze"},
+  {"id": "XC252842", "en": "Isadora Cao", "cls": "Pre-Bronze"},
+  {"id": "XC273052", "en": "Mason Shan", "cls": "Pre-Bronze"},
+  {"id": "XC230351", "en": "Kevin Liu", "cls": "Pre-Bronze"},
+  {"id": "XC262762", "en": "Aiden Wu", "cls": "Pre-Bronze"},
+  {"id": "XC260524", "en": "Ashley Zhuang", "cls": "Pre-Bronze"},
+  {"id": "XC255764", "en": "Eason Zhuang", "cls": "Pre-Bronze"},
+  {"id": "XC253765", "en": "Kaelyn He", "cls": "Pre-Bronze"},
+  {"id": "XC252995", "en": "Claire Huo", "cls": "Pre-Bronze"},
+  {"id": "XC263380", "en": "Luke Zhou", "cls": "Pre-Bronze"},
+  {"id": "XC254891", "en": "Tyler Rong", "cls": "Pre-Bronze"},
+  {"id": "XC264620", "en": "Haoxuan Tan", "cls": "Pre-Bronze"},
+  {"id": "XC265545", "en": "Aaron Zhengxian Huang", "cls": "Pre-Bronze"},
+  {"id": "XC241883", "en": "Jinxin Liu", "cls": "Bronze 1"},
+  {"id": "XC253936", "en": "Mason Cao", "cls": "Bronze 1"},
+  {"id": "XC262531", "en": "Nina Liu", "cls": "Bronze 1"},
+  {"id": "XC255608", "en": "Roger Yu", "cls": "Bronze 1"},
+  {"id": "XC254882", "en": "Andrew Ge", "cls": "Bronze 1"},
+  {"id": "XC254808", "en": "Maxwell Doong", "cls": "Bronze 1"},
+  {"id": "XC262572", "en": "Stanley Fan", "cls": "Bronze 1"},
+  {"id": "XC241955", "en": "Alex Jiang", "cls": "Bronze 1"},
+  {"id": "XC254304", "en": "Viola Phu", "cls": "Bronze 1"},
+  {"id": "XC255858", "en": "Felix", "cls": "Bronze 1"},
+  {"id": "XC254982", "en": "Jeff", "cls": "Bronze 1"},
+  {"id": "XC253211", "en": "Geoffrey Dai", "cls": "Bronze 1"},
+  {"id": "XC242022", "en": "Jason Huo", "cls": "Bronze 1"},
+  {"id": "XC255001", "en": "Jason Jin", "cls": "Bronze 1"},
+  {"id": "XC253821", "en": "Elena Luo", "cls": "Bronze 1"},
+  {"id": "XC254888", "en": "Victor Zhang", "cls": "Bronze 1"},
+  {"id": "XC263960", "en": "George Wei", "cls": "Bronze 1"},
+  {"id": "XC241974", "en": "Isaac Jin", "cls": "Bronze 1"},
+  {"id": "XC242015", "en": "Selena Wu", "cls": "Bronze 1"},
+  {"id": "XC255046", "en": "Howard Li", "cls": "Bronze 1"},
+  {"id": "XC255295", "en": "Henry Xu", "cls": "Bronze 1"},
+  {"id": "XC273059", "en": "Matt Tran", "cls": "Bronze 2"},
+  {"id": "XC253287", "en": "Amy Lin", "cls": "Bronze 2"},
+  {"id": "XC255164", "en": "Nathan Xiao", "cls": "Bronze 2"},
+  {"id": "XC254911", "en": "Liam Gao", "cls": "Bronze 2"},
+  {"id": "XC230287", "en": "Alex Sui", "cls": "Bronze 2"},
+  {"id": "XC255627", "en": "Wesley Li", "cls": "Bronze 2"},
+  {"id": "XC254290", "en": "Wangchen Gao (Ethan)", "cls": "Bronze 2", "aka": ["Wangchen Gao", "Ethan Gao"]},
+  {"id": "XC260103", "en": "Zimeng Dou", "cls": "Bronze 2"},
+  {"id": "XC264602", "en": "Steven Shu", "cls": "Bronze 2"},
+  {"id": "XC253339", "en": "Owen Du", "cls": "Bronze 2"},
+  {"id": "XC260218", "en": "Leonardo Tang", "cls": "Bronze 2"},
+  {"id": "XC255754", "en": "Hannah Li", "cls": "Bronze 2"},
+  {"id": "XC254862", "en": "Audrey Hu", "cls": "Bronze 2"},
+  {"id": "XC260219", "en": "Martin Tang", "cls": "Bronze 2"},
+  {"id": "XC263372", "en": "Alan Su", "cls": "Bronze 2"},
+  {"id": "XC264818", "en": "Ethan Wang", "cls": "Bronze 2"},
+  {"id": "XC260718", "en": "Frank Xia", "cls": "Silver"},
+  {"id": "XC220170", "en": "Ethan Yan", "cls": "Silver"},
+  {"id": "XC241702", "en": "Aiden Wu", "cls": "Silver"},
+  {"id": "XC230309", "en": "Ryan Zhu", "cls": "Silver"},
+  {"id": "XC230231", "en": "Eric Li", "cls": "Silver"},
+  {"id": "XC241052", "en": "Enoch Lai", "cls": "Silver"},
+  {"id": "XC242327", "en": "Lily Han", "cls": "Silver"},
+  {"id": "XC241696", "en": "Justin Wang", "cls": "Silver"},
+  {"id": "XC242117", "en": "Eric Yang", "cls": "Silver"},
+  {"id": "XC241518", "en": "Yeeyao Wang", "cls": "Silver"}
+];
+const ARRIVE = "8:50 AM";
+
+/* 教室分布（按手绘草图，两排教室）。type: cl=班级教室, of=Camp Office, gr=其他房间 */
+const LAYOUT = [
+  {floor:"Row 2", zh:"第二排", rooms:[["Silver","cl"],["Bronze 1","cl"],["Bronze 2","cl"]]},
+  {floor:"Row 1", zh:"第一排", rooms:[["101","cl"],["102","cl"],["200","cl"],["Camp Office","of"],["Pre-Bronze","cl"]]}
+];
+
+/* 每日日程：[开始分钟, 时间, 英文, 中文, 备注, 类型 k=重点 sp=当天特别活动] */
+const BASE = [
+  [530,"8:50 AM","Drop-off","送达","","k"],
+  [540,"9:00 AM – 12:15 PM","Morning Session","上午课","10-min break every hour · 每小时休息 10 分钟"],
+  [735,"12:15 – 1:30 PM","Lunch Break","午餐"],
+  [810,"1:30 – 3:30 PM","Afternoon Session","下午课","10-min break every hour · 每小时休息 10 分钟"],
+  [930,"3:30 – 4:00 PM","Outdoor Activities","户外活动"],
+  [960,"4:00 – 5:00 PM","Afternoon Session","下午课"],
+  [1020,"5:00 PM","Pick-up","接孩子","","k"]
+];
+const DAYS = [
+  {date:"2026-12-19", wd:"Sat", extra:[[539,"9:00 – 9:30 AM","Opening Ceremony","开营仪式","Parents in the Camp Office; students join from their own classroom · 家长在 Camp Office，学生在自己教室参加","sp"]]},
+  {date:"2026-12-20", wd:"Sun", extra:[]},
+  {date:"2026-12-21", wd:"Mon", extra:[[990,"4:30 – 5:30 PM","Special Lecture: STEM in the AI Era","特别讲座：AI 时代的 STEM","","sp"]]},
+  {date:"2026-12-22", wd:"Tue", extra:[]},
+  {date:"2026-12-23", wd:"Wed", pick:[1050,"5:30 PM"], extra:[[990,"4:30 – 5:00 PM","X-Camp Alumni Sharing","X-Camp 校友分享","","sp"],[1021,"5:00 – 5:30 PM","Closing Ceremony","结营仪式","","sp"]]}
+];
+const HELP = "Can't find your child? Ask staff at the Check-In point. · 查不到？请到报到点找工作人员。";
+/* ==================================================================== */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s ?? "").normalize("NFKC").toLowerCase().replace(/[\s.,'’\-_·]/g, "");
+const toks = s => String(s ?? "").normalize("NFKC").toLowerCase().split(/[\s.,\-_·]+/).filter(Boolean);
+function lev(a, b){
+  const m = a.length, n = b.length; if(!m) return n; if(!n) return m;
+  let p = Array.from({length:n+1}, (_, j) => j);
+  for(let i = 1; i <= m; i++){ const c = [i]; for(let j = 1; j <= n; j++) c[j] = Math.min(p[j]+1, c[j-1]+1, p[j-1] + (a[i-1] === b[j-1] ? 0 : 1)); p = c; }
+  return p[n];
+}
+const sim = (a, b) => (a && b) ? 1 - lev(a, b) / Math.max(a.length, b.length) : 0;
+function score(st, raw){
+  const q = norm(raw); if(!q) return 0;
+  const id = norm(st.id);
+  if(q === id) return 1;
+  if(/\d{4,}/.test(q) && id.includes(q)) return .8;
+  if(/^[a-z]{0,3}\d+$/.test(q)) return sim(q, id) >= .8 ? .75 : 0;
+  let best = 0;
+  for(const name of [st.en, ...(st.aka || [])]){
+    const n = norm(name); if(!n) continue;
+    if(q === n) return .99;
+    const tn = toks(name), tq = toks(raw);
+    if(tq.length > 1 && norm([...tq].reverse().join("")) === n) return .99;
+    if(n.includes(q) && q.length >= 2) best = Math.max(best, .6 + .3 * q.length / n.length);
+    best = Math.max(best, sim(q, n) * .95);
+    if(tq.length && tn.length){
+      const s = tq.map(t => Math.max(...tn.map(x => sim(t, x)))).reduce((a,b) => a+b, 0) / tq.length;
+      best = Math.max(best, s * (tq.length >= tn.length ? .93 : .85));
+    }
+  }
+  return best;
+}
+
+/* ---------- steps ---------- */
+function drawSteps(st){
+  const where = st ? `<b>${esc(st.cls)}</b>` : "their own classroom";
+  const S = [
+    ["Drive in through the camp gate on Moorpark Ave","从 Moorpark Ave 营地入口驶入"],
+    ["Park in the inner parking lot, then walk","在内部停车场停好车后步行"],
+    ["Go to the Check-In point and check in","前往报到点报到"]
+  ].map(([en, zh]) => `<li><div><b>${esc(en)}</b><span class="zh">${esc(zh)}</span></div></li>`).join("");
+  $("#steps").innerHTML = S + `<li class="last"><div><b>After check-in 报到完成后</b>
+    <div class="split">
+      <div><b>Students</b> go to ${where} and join the Opening Ceremony from the classroom<span class="zh">学生进入自己的教室，在班级里参加开营仪式</span></div>
+      <div><b>Parents</b> go to the <b>Camp Office</b> for the Opening Ceremony (Dec 19, 9:00 AM)<span class="zh">家长前往 Camp Office 参加开营仪式</span></div>
+    </div></div></li>`;
+}
+
+/* ---------- floor plan ---------- */
+function drawPlan(st){
+  const mine = st ? norm(st.cls) : "";
+  $("#plan").innerHTML = LAYOUT.map(f => `<div class="fl"><h3>${esc(f.floor)}<span>${esc(f.zh)}</span></h3>
+    <div class="rooms" style="grid-template-columns:${f.rooms.map(r => r[1] === "gr" ? "minmax(0,.75fr)" : "minmax(0,1.25fr)").join(" ")}">${
+      f.rooms.map(([n, t]) => {
+        const me = t === "cl" && norm(n) === mine;
+        const tag = me ? "<small>Your child · 孩子教室</small>" : t === "of" ? "<small>Parents · 家长</small>" : "";
+        return `<div class="${t}${me ? " me" : ""}">${esc(n)}${tag}</div>`;
+      }).join("")}</div></div>`).join("") +
+    `<div class="key"><span><i style="background:var(--yel)"></i>Your child's class 孩子教室</span><span><i style="background:light-dark(#fff3e4,#3a2a1a);border:2px solid var(--org)"></i>Camp Office · Opening Ceremony 开营仪式</span></div>`;
+}
+
+/* ---------- schedule ---------- */
+const pad = n => String(n).padStart(2, "0");
+const now = new Date();
+const today = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+let sel = DAYS.findIndex(d => d.date === today);
+if(sel < 0) sel = today < DAYS[0].date ? 0 : DAYS.length - 1;
+function drawTabs(){
+  $("#tabs").innerHTML = DAYS.map((d, i) => {
+    const [, m, dd] = d.date.split("-");
+    return `<button type="button" role="tab" id="t${i}" aria-selected="${i === sel}">${d.date === today ? '<b class="t">Today</b>' : ""}${esc(d.wd)} ${+m}/${+dd}<small>Day ${i+1} · 第${i+1}天</small></button>`;
+  }).join("");
+  const D = DAYS[sel], base = BASE.map(r => r[2] === "Pick-up" && D.pick ? [D.pick[0], D.pick[1], ...r.slice(2)] : r);
+  const items = [...base, ...D.extra].map((r, i) => [r, i]).sort((a, b) => a[0][0] - b[0][0] || a[1] - b[1]).map(x => x[0]);
+  $("#day").innerHTML = `<ul>${items.map(([, t, en, zh, note, k]) =>
+    `<li class="${k || ""}"><time>${esc(t)}</time><div><b>${esc(en)}</b><span class="zh">${esc(zh)}</span>${note ? `<span class="note">${esc(note)}</span>` : ""}</div></li>`).join("")}</ul>`;
+  $("#tabs").querySelectorAll("button").forEach((b, i) => b.onclick = () => { sel = i; drawTabs(); $("#t" + i).focus(); });
+  $("#t" + sel).scrollIntoView({block:"nearest", inline:"nearest"});
+}
+$("#tabs").addEventListener("keydown", e => {
+  if(e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+  sel = (sel + (e.key === "ArrowRight" ? 1 : -1) + DAYS.length) % DAYS.length; drawTabs(); $("#t" + sel).focus();
+});
+
+/* ---------- lookup ---------- */
+function show(st){
+  $("#out").innerHTML = `<article class="res">
+    <div class="who"><b>${esc(st.en || "Student")}</b><span>X-Camp ID · ${esc(st.id)}</span></div>
+    <div class="cls"><small>Class 班级</small><strong>${esc(st.cls)}</strong><em>Arrive by ${esc(ARRIVE)}<span>入场时间</span></em></div>
+    <button class="see" type="button" id="see">Find classroom · 查看教室位置</button>
+  </article>`;
+  $("#see").onclick = () => $("#layout").scrollIntoView({behavior:"smooth", block:"start"});
+  drawSteps(st); drawPlan(st);
+  try { localStorage.setItem("xc-wc-last", st.id); } catch(e) {}
+}
+function search(raw){
+  if(/[\u3400-\u9fff]/.test(raw)){
+    $("#out").innerHTML = `<div class="none"><h3>Please use the English name · 请输入英文名</h3><p>Chinese names aren't supported. Enter the English name or X-Camp ID.<br>不支持中文名，请输入孩子的英文名或 X-Camp ID。</p></div>`;
+    drawSteps(); drawPlan(); return;
+  }
+  const hits = DATA.map(st => ({st, s:score(st, raw)})).filter(h => h.s >= .6).sort((a, b) => b.s - a.s);
+  if(!hits.length){
+    $("#out").innerHTML = `<div class="none"><h3>No match · 没有找到</h3><p>Check the spelling or try the X-Camp ID.<br>请检查拼写，或换成 X-Camp ID 再试。</p></div>`;
+    drawSteps(); drawPlan(); return;
+  }
+  const top = hits[0], near = hits.filter(h => h.s >= top.s - .15);
+  if(near.length === 1 && top.s >= .99) return show(top.st);
+  if(near.length === 1){
+    $("#out").innerHTML = `<div class="pick"><h3>Is this your child? · 是这位学生吗？</h3>
+      <div class="cf"><b>${esc(top.st.en)}</b><span>X-Camp ID · ${esc(top.st.id)}</span></div>
+      <div class="yn"><button type="button" class="y" id="yes">Yes, that's my child · 是的</button><button type="button" id="no">No, search again · 不是，重新输入</button></div></div>`;
+    $("#yes").onclick = () => show(top.st);
+    $("#no").onclick = () => { $("#out").innerHTML = ""; $("#q").select(); $("#q").focus(); };
+    drawSteps(); drawPlan(); return;
+  }
+  const opts = near.slice(0, 6);
+  $("#out").innerHTML = `<div class="pick"><h3>Which one? · 是哪一位？</h3>${
+    opts.map((h, i) => `<button type="button" data-i="${i}"><span><b>${esc(h.st.en)}</b><br><small>X-Camp ID ${esc(h.st.id)}</small></span><small>${esc(h.st.cls)}</small></button>`).join("")}</div>`;
+  $("#out").querySelectorAll("button").forEach(b => b.onclick = () => show(opts[+b.dataset.i].st));
+  drawSteps(); drawPlan();
+}
+
+$("#help").textContent = HELP;
+$("#f").addEventListener("submit", e => { e.preventDefault(); const v = $("#q").value.trim(); if(v) search(v); else $("#q").focus(); });
+$("#mapimg").onclick = () => { $("#zoom").hidden = false; };
+$("#zoom").onclick = () => { $("#zoom").hidden = true; };
+drawSteps(); drawPlan(); drawTabs();
+try { const last = localStorage.getItem("xc-wc-last"); const st = last && DATA.find(s => s.id === last); if(st) show(st); } catch(e) {}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
