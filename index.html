@@ -106,6 +106,13 @@ label.l small{font-weight:700;color:var(--mut)}
     </form>
   </div>
   <section id="out" aria-live="polite"></section>
+<style>
+.svb{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;background:var(--org);color:#fff;border:0;border-radius:16px;padding:12px 16px;text-align:left;cursor:pointer;min-height:56px}
+.svb b{display:block;font-size:17px;font-weight:900;line-height:1.2}
+.svb span{font-size:13px;font-weight:700;opacity:.95}
+.svb i{margin-left:auto;font-style:normal;font-weight:900;background:#fff;color:var(--navy);border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap}
+</style>
+  <button class="svb" type="button" id="svbtn"><div><b>How was camp? Parent Survey</b><span>家长问卷 · 告诉我们孩子回家路上说了什么</span></div><i>Open 打开</i></button>
 
 <style>
 .sec{margin-top:24px}
@@ -198,6 +205,36 @@ footer{text-align:center;font-size:13px;color:var(--mut);margin:24px 0 30px}
 </style>
   <footer id="help"></footer>
 </main>
+<style>
+#sv{position:fixed;inset:0;z-index:10;background:rgba(10,8,40,.6);display:grid;place-items:center;padding:16px}
+#sv[hidden]{display:none}
+#sv .m{background:var(--card);color:var(--ink);border-radius:22px;max-width:380px;width:100%;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);position:relative}
+#sv .hd{background:var(--org);color:var(--navy);padding:20px 20px 16px}
+#sv .hd h2{font-size:30px;font-weight:900}
+#sv .hd p{margin:6px 0 0;font-weight:700;font-size:15px;line-height:1.35}
+#sv .hd p span{display:block;font-weight:600;font-size:14px}
+#sv .bd{padding:16px 20px 18px;text-align:center}
+#sv img{width:180px;height:180px;image-rendering:pixelated;border-radius:10px;border:1px solid var(--line)}
+#sv .cap{font-size:13px;color:var(--mut);margin:4px 0 12px}
+#sv a.go2{display:block;background:var(--navy);color:#fff;text-decoration:none;font-weight:900;border-radius:14px;padding:13px;font-size:17px}
+:root[data-theme=dark] #sv a.go2{background:var(--yel);color:var(--navy)}
+#sv .url{font-size:13px;color:var(--mut);margin:8px 0 0;overflow-wrap:anywhere}
+#sv .later{margin-top:10px;background:none;border:0;color:var(--mut);font-weight:800;min-height:44px;cursor:pointer;width:100%}
+#sv .x{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.75);color:var(--navy);font-size:22px;font-weight:900;cursor:pointer}
+</style>
+<div id="sv" hidden role="dialog" aria-modal="true" aria-labelledby="svt">
+  <div class="m">
+    <button class="x" type="button" aria-label="Close 关闭" data-close>×</button>
+    <div class="hd"><h2 id="svt">How was camp?</h2><p>Tell us what your child said on the ride home.<span>营期感受如何？告诉我们孩子回家路上说了什么。</span></p></div>
+    <div class="bd">
+      <img src="data:image/png;base64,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" alt="QR code for the parent survey">
+      <p class="cap">Scan the QR code or tap the button below · 扫码或点击下方按钮</p>
+      <a class="go2" href="https://bit.ly/XC26DayCampParentSurvey" target="_blank" rel="noopener">Take the survey · 填写问卷</a>
+      <p class="url">bit.ly/XC26DayCampParentSurvey</p>
+      <button class="later" type="button" data-close>Maybe later · 稍后再填</button>
+    </div>
+  </div>
+</div>
 <div id="zoom" hidden><img src="map.jpg" alt="Campus route map, large"><button type="button" aria-label="Close 关闭">×</button></div>
 
 <script>
@@ -471,6 +508,21 @@ $("#f").addEventListener("submit", e => { e.preventDefault(); const v = $("#q").
 $("#mapimg").onclick = () => { $("#zoom").hidden = false; };
 $("#zoom").onclick = () => { $("#zoom").hidden = true; };
 drawSteps(); drawPlan(); drawTabs();
+
+/* ---------- parent survey popup ----------
+   每次打开页面都会弹出；家长点过 "Take the survey" 后，这部手机就不再自动弹出 */
+const sv = $("#sv");
+const openSurvey = () => { sv.hidden = false; sv.querySelector(".go2").focus(); };
+const closeSurvey = () => { sv.hidden = true; };
+$("#svbtn").onclick = openSurvey;
+sv.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSurvey);
+sv.addEventListener("click", e => { if(e.target === sv) closeSurvey(); });
+addEventListener("keydown", e => { if(e.key === "Escape" && !sv.hidden) closeSurvey(); });
+sv.querySelector(".go2").addEventListener("click", () => { try { localStorage.setItem("xc-wc-survey-done", "1"); } catch(e) {} setTimeout(closeSurvey, 300); });
+{
+  let done = null; try { done = localStorage.getItem("xc-wc-survey-done"); } catch(e) {}
+  if(!done) setTimeout(openSurvey, 1200);
+}
 try { const last = localStorage.getItem("xc-wc-last"); const st = last && DATA.find(s => s.id === last); if(st) show(st); } catch(e) {}
 }
 </script>
